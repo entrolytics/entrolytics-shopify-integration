@@ -50,7 +50,7 @@
     "@types/react-dom": "^19.3.0",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
-    "prisma": "^7.10.1",
+    "prisma": "^8.0.0-rc.36",
     "typescript": "next",
     "vite": "^8.4.0",
     "vitest": "^5.1.2"
