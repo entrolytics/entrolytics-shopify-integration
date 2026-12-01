@@ -20,9 +20,8 @@
     "check": "react-router typegen && tsc --noEmit",
     "lint": "oxlint --fix . && oxfmt --write .",
     "lint:check": "oxlint . && oxfmt --check .",
-    "lint:fix-unsafe": "oxlint -f stylish --import-plugin --type-aware --type-check --vitest-plugin --fix --fix-suggestions --fix-dangerously src/",
+    "lint:fix-unsafe": "oxlint -f stylish --import-plugin --type-aware --type-check --fix --fix-suggestions --fix-dangerously src/",
     "format": "oxfmt --write .",
-    "test": "vitest run",
     "typecheck": "react-router typegen && tsc --noEmit",
     "deploy": "shopify app deploy",
     "generate": "shopify app generate"
@@ -52,8 +51,7 @@
     "oxlint": "^1.95.0",
     "prisma": "^8.0.0-rc.36",
     "typescript": "next",
-    "vite": "^8.4.0",
-    "vitest": "^5.1.2"
+    "vite": "^8.4.0"
   },
   "engines": {
     "node": ">=24.22.3"
